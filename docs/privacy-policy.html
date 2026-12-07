@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dot Browser — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0b0b0c;
+      --surface: #141416;
+      --line: #26262a;
+      --text: #f3f3f4;
+      --muted: #9a9aa0;
+      --accent: #c8102e;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f6f7;
+        --surface: #ffffff;
+        --line: #e4e4e7;
+        --text: #111113;
+        --muted: #5a5a62;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 15px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 24px 16px 48px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 13px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); display: inline-block; }
+    .lang { display: flex; gap: 6px; }
+    .lang button {
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang button.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 20px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; line-height: 1.25; }
+    h2 { margin: 0 0 10px; font-size: 16px; }
+    p { margin: 0 0 10px; color: var(--text); }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 6px 0 0; padding-left: 18px; }
+    li { margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+    .hidden { display: none; }
+    a { color: var(--accent); }
+    code { font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><span class="dot"></span>Dot Browser</div>
+      <div class="lang">
+        <button id="btn-en" class="active" type="button" onclick="setLang('en')">EN</button>
+        <button id="btn-ru" type="button" onclick="setLang('ru')">RU</button>
+      </div>
+    </div>
+
+    <div id="lang-en">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Last updated: November 29, 2026 • App: Dot Browser (app.dot.browser)</div>
+
+      <div class="card">
+        <h2>1. Data We Collect</h2>
+        <p>Dot Browser does not collect, sell, or transmit your personal data to developer servers. The app contains no third-party analytics, advertising SDKs, or hidden telemetry.</p>
+      </div>
+
+      <div class="card">
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>To provide core browser functionality, the following data is stored exclusively on your device:</p>
+        <ul>
+          <li>browsing history, bookmarks, open tabs, and tab groups;</li>
+          <li>app preferences, themes, ad-block filter lists, and site exceptions;</li>
+          <li>cookies, cache, and site storage managed by Android WebView;</li>
+          <li>a local hash of your PIN or password if you enable app lock;</li>
+          <li>saved logins and passwords, if you use the built-in password manager — encrypted with a key held in the Android Keystore;</li>
+          <li>your downloads list and installed userscripts.</li>
+        </ul>
+        <p>You can clear history, cache, and cookies at any time in browser settings.</p>
+      </div>
+
+      <div class="card">
+        <h2>3. Third-Party Websites and Services</h2>
+        <p>Some features send requests directly from your device to third parties. None of this data reaches the developer.</p>
+        <ul>
+          <li><strong>Websites you open</strong> — receive the usual request data (IP address, user agent, cookies). The app also loads the site's own icon (<code>/favicon.ico</code>) to show it in tabs, bookmarks, and history.</li>
+          <li><strong>Search engine you choose</strong> — receives your search query. If search suggestions are enabled, the text you type in the address bar is sent to that search engine as you type.</li>
+          <li><strong>Page translation</strong> — when you translate a page, its text or address is sent to the translation provider (Google Translate or Yandex Translate).</li>
+          <li><strong>Ad-block filter lists</strong> — downloaded from public list providers (for example, pgl.yoyo.org), which see only standard request data such as your IP address.</li>
+        </ul>
+        <p>These services process data under their own privacy policies.</p>
+      </div>
+
+      <div class="card">
+        <h2>4. Device Permissions</h2>
+        <ul>
+          <li><strong>Internet</strong> — loading web pages and downloading files.</li>
+          <li><strong>Camera</strong> — used for scanning QR codes and, with your permission, for websites that request camera access. Images are not stored or sent anywhere by the app.</li>
+          <li><strong>Notifications</strong> — showing download progress and media playback controls.</li>
+          <li><strong>Biometrics</strong> — used solely for local app unlock and password manager access when enabled by you.</li>
+          <li><strong>Wallpaper</strong> — used only when you choose to set an image as your wallpaper.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>5. Children's Privacy</h2>
+        <p>Dot Browser is not directed to children under 13 and does not knowingly collect personal information from children.</p>
+      </div>
+
+      <div class="card">
+        <h2>6. Changes to This Policy</h2>
+        <p>We may update this policy as features evolve. The latest version is always available inside the app settings and on the Google Play store listing.</p>
+      </div>
+
+      <div class="card">
+        <h2>7. Contact</h2>
+        <p>Questions about this policy or your data: <a href="mailto:stokeley1447@gmail.com">stokeley1447@gmail.com</a>.</p>
+      </div>
+    </div>
+
+    <div id="lang-ru" class="hidden">
+      <h1>Политика конфиденциальности</h1>
+      <div class="meta">Дата обновления: 29 ноября 2026 • Приложение: Dot Browser (app.dot.browser)</div>
+
+      <div class="card">
+        <h2>1. Какие данные собирает Dot Browser</h2>
+        <p>Dot Browser не собирает, не продаёт и не передаёт ваши персональные данные на серверы разработчика. В приложении нет встроенной аналитики, рекламных SDK и скрытой телеметрии.</p>
+      </div>
+
+      <div class="card">
+        <h2>2. Данные, которые хранятся локально на устройстве</h2>
+        <p>Для работы браузера следующие данные сохраняются только в памяти вашего устройства:</p>
+        <ul>
+          <li>история посещений, закладки, открытые вкладки и группы вкладок;</li>
+          <li>настройки интерфейса, темы, списки фильтров рекламы и исключения для сайтов;</li>
+          <li>файлы cookie, кэш и данные сайтов (управляются Android WebView);</li>
+          <li>хэш PIN-кода или пароля, если вы включили защиту приложения;</li>
+          <li>сохранённые логины и пароли, если вы пользуетесь встроенным менеджером паролей — они зашифрованы ключом из Android Keystore;</li>
+          <li>список загрузок и установленные пользовательские скрипты.</li>
+        </ul>
+        <p>Вы можете удалить историю, кэш и cookie в любой момент через настройки браузера.</p>
+      </div>
+
+      <div class="card">
+        <h2>3. Сторонние сайты и сервисы</h2>
+        <p>Некоторые функции отправляют запросы с вашего устройства напрямую сторонним сервисам. Разработчик эти данные не получает.</p>
+        <ul>
+          <li><strong>Открываемые сайты</strong> — получают обычные данные запроса (IP-адрес, user agent, cookie). Также браузер загружает собственную иконку сайта (<code>/favicon.ico</code>), чтобы показать её во вкладках, закладках и истории.</li>
+          <li><strong>Выбранная поисковая система</strong> — получает ваш поисковый запрос. Если включены поисковые подсказки, текст из адресной строки отправляется поисковой системе по мере ввода.</li>
+          <li><strong>Перевод страниц</strong> — при переводе текст или адрес страницы отправляется сервису перевода (Google Переводчик или Яндекс Переводчик).</li>
+          <li><strong>Списки фильтров рекламы</strong> — загружаются с публичных серверов списков (например, pgl.yoyo.org), которые видят только стандартные данные запроса, например IP-адрес.</li>
+        </ul>
+        <p>Эти сервисы обрабатывают данные по своим политикам конфиденциальности.</p>
+      </div>
+
+      <div class="card">
+        <h2>4. Разрешения устройства</h2>
+        <ul>
+          <li><strong>Интернет</strong> — загрузка веб-страниц и файлов.</li>
+          <li><strong>Камера</strong> — для сканирования QR-кодов и, с вашего согласия, для сайтов, которые запрашивают доступ к камере. Приложение не сохраняет и никуда не отправляет изображения.</li>
+          <li><strong>Уведомления</strong> — отображение статуса загрузок и воспроизведения медиа.</li>
+          <li><strong>Биометрия</strong> — только для локальной разблокировки браузера и менеджера паролей, если вы включили защиту.</li>
+          <li><strong>Обои</strong> — только когда вы сами устанавливаете изображение как обои.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>5. Конфиденциальность детей</h2>
+        <p>Приложение не предназначено специально для детей младше 13 лет и не собирает персональные данные детей.</p>
+      </div>
+
+      <div class="card">
+        <h2>6. Изменения политики</h2>
+        <p>Мы можем обновлять эту политику при добавлении новых функций. Актуальная версия всегда доступна в настройках приложения и на странице приложения в Google Play.</p>
+      </div>
+
+      <div class="card">
+        <h2>7. Контакты</h2>
+        <p>Вопросы по этой политике и вашим данным: <a href="mailto:stokeley1447@gmail.com">stokeley1447@gmail.com</a>.</p>
+      </div>
+    </div>
+  </div>
+  <script>
+    function setLang(lang) {
+      document.getElementById('lang-ru').classList.toggle('hidden', lang !== 'ru');
+      document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-ru').classList.toggle('active', lang === 'ru');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang;
+    }
+    const qLang = new URLSearchParams(window.location.search).get('lang');
+    if (qLang === 'en' || qLang === 'ru') {
+      setLang(qLang);
+    } else if (navigator.language && navigator.language.toLowerCase().startsWith('ru')) {
+      setLang('ru');
+    }
+  </script>
+</body>
+</html>
